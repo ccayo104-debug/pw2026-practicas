@@ -1,0 +1,30 @@
+RESUMEN DE CAMBIOS — PUNTO 4
+
+Archivos modificados:
+- index.html: se enlazó la hoja css/estilos.css y se corrigió la ruta de la imagen a imagenes/CORTE%20DE%20PASTO.webp. También se agregaron metadatos de codificación, viewport y descripción, y se completó el elemento <body>.
+- css/estilos.css: se actualizó la paleta a tonos verdes y naturales, el fondo, el encabezado y las tarjetas; se agregaron efectos sutiles de interacción y se conservaron los ajustes para pantallas pequeñas.
+- js/punto4.js: se agregó la lógica DOM descrita debajo.
+
+Acciones realizadas por JavaScript al cargar el documento:
+1. Selección: se buscó el elemento <main>, contenedor principal de la información del servicio.
+2. Creación: se creó un elemento <p> con document.createElement("p").
+3. Contenido: se asignó mediante textContent el mensaje: «Servicio de corte de césped y desmalezado en El Carril y localidades cercanas. Consultas por teléfono o WhatsApp: +54 9 3872 13-6055.»
+4. Clase CSS: se agregó al párrafo la clase «mensaje-servicio».
+5. Estilos: se creó un elemento <style> y se agregó al <head> para definir la apariencia de .mensaje-servicio con los colores y el diseño de la interfaz.
+6. Inserción: el elemento <style> se añadió a <head> y el párrafo de aviso se insertó al final de <main> mediante appendChild().
+7. Eliminación: se localizó bajo <main> la sección cuyo encabezado es «Información Complementaria» y se eliminó con remove(). Si no existe <main> o no se encuentra esa sección, la ejecución no intenta operar sobre el elemento ausente.
+
+La lógica JavaScript se ejecuta después de DOMContentLoaded.
+ PROM UTILIZADO 
+ Trabaja sobre una copia del documento de producto o servicio desarrollado eN EL punto4 (sin tocar el archivo original). En el JavaScript enlazado al documento, implementa lo siguiente:
+
+1. Selecciona el contenedor principal de información del producto o servicio.
+2. Crea un nuevo elemento HTML utilizando `createElement()`.
+3. Asígnale contenido mediante `textContent`.
+4. Agrégale una clase CSS.
+5. Inserta el nuevo elemento dentro del contenedor utilizando `appendChild()`.
+6. Elimina un elemento del documento utilizando `remove()`.
+7. Enlaza y aplica desde JavaScript las hojas/reglas de estilo y las rutas de imágenes correspondientes para mejorar la presentación del producto o servicio.
+8. Dale vida a la página con JavaScript: agrega animación de entrada suave para el contenedor y el nuevo elemento, efectos hover (elevación, cambio de sombra o borde), transiciones fluidas y un detalle interactivo ligero al pasar o hacer clic.
+
+Al finalizar, genera un archivo de texto (por ejemplo, `resumen_producto_servicio.txt`) detallando exactamente qué cambios, selecciones, inserciones, eliminaciones, enlaces y animaciones se realizaron.

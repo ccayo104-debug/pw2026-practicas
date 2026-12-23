@@ -1,0 +1,51 @@
+Resumen de cambios realizados en el punto 3
+
+JavaScript utilizado: punto3/js/punto3.js
+
+1. Selección de las películas
+Se seleccionaron las películas de la tabla con document.querySelectorAll("#cartelera tbody th[scope='row']").
+
+2. Consulta de cantidad
+Se mostró en la consola la cantidad de elementos encontrados mediante console.log().
+
+3. Recorrido de elementos
+Se recorrieron las películas con forEach(). Para cada una se obtuvo su texto original y se mostró en la consola.
+
+4. Clase CSS común
+Se agregó la clase "pelicula-cartelera" a cada elemento seleccionado. Las filas también recibieron la clase "fila-pelicula".
+
+5. Modificación de una película
+La primera película se modificó y ahora muestra "Avatar 2" con el detalle "Estreno destacado" mediante innerHTML.
+
+6. Enlace de estilos e imágenes
+Desde JavaScript se añadió dinámicamente una etiqueta link hacia "css/estilos.css".
+La imagen principal se actualizó con setAttribute() hacia "imagenes/cinepolis.webp" y su texto alternativo también fue actualizado.
+
+7. Animaciones y efectos
+Se agregaron desde JavaScript reglas de estilo para:
+- animación de entrada de la tabla;
+- animación escalonada de las películas;
+- elevación y escala suave al pasar el cursor;
+- cambio de fondo, brillo y sombra;
+- resaltado visual de la película activa;
+- estados de focus y click para navegación accesible;
+- interacción suave sobre la imagen principal;
+- reducción de movimiento cuando el usuario lo configura en su sistema.
+
+8. Detalle interactivo
+Al pasar el cursor, hacer clic o enfocar una película, se elimina el estado activo de las demás y se resalta la película seleccionada.
+
+El archivo HTML original no fue modificado directamente.
+    PROM UTILIZADO  
+    Trabaja  con el punto3  (sin modificar el archivo original). Sin modificar el archivo HTML, enlaza y aplica todos los estilos, imágenes y efectos de movimiento desde JavaScript para darle vida a la cartelera, e implementa lo siguiente:
+
+1. Selecciona todos los elementos que representan películas utilizando `querySelectorAll()`.
+2. Obtén y muestra en la consola la cantidad de películas encontradas.
+3. Recorre los elementos seleccionados utilizando `forEach()`.
+4. Muestra en la consola el contenido de cada película.
+5. Agrega una clase CSS a todos los elementos seleccionados.
+6. Selecciona una película en particular y modifica su contenido.
+7. Enlaza y aplica desde JavaScript las hojas/reglas de estilo y las rutas de imágenes correspondientes.
+8. Dale vida a la página con JavaScript: agrega animación de entrada escalonada para las películas, efectos hover suaves (elevación, escala sutil, brillo o cambio de sombra), transiciones fluidas y un detalle interactivo ligero al pasar o hacer clic (como resaltar la película activa o mostrar un estado visual).
+
+Al finalizar, genera un archivo de texto (por ejemplo, `resumen_cartelera.txt`) detallando qué cambios, enlaces, animaciones y consultas se realizaron.

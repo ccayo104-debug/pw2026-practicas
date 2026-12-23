@@ -1,0 +1,40 @@
+ORGANIZACIÓN DEL PUNTO 5
+
+Estructura de recursos:
+- punto5.html: documento del formulario.
+- css/estilos.css: hoja de estilos visual.
+- imagenes/curso.jpg: imagen utilizada en el encabezado.
+- js/punto5.js: manipulación del DOM y aplicación de rutas y estilos dinámicos.
+
+Cambios de organización y enlaces:
+1. Se movió curso.jpg desde la raíz de punto5 a la carpeta imagenes.
+2. En punto5.html se enlazó css/estilos.css y se actualizó la imagen a imagenes/curso.jpg.
+3. En punto5.html se agregó la referencia a js/punto5.js con defer y metadatos de codificación y viewport.
+4. Se corrigió el carácter suelto antes de la etiqueta de imagen.
+5. Desde js/punto5.js se reafirma la ruta de la hoja de estilos y de la imagen.
+
+Funciones del archivo JavaScript:
+- Cambia el título principal a «Inscribite a tu próximo curso» y agrega la clase titulo-destacado.
+- Selecciona los campos input, select y textarea, muestra la cantidad encontrada en consola y agrega a todos la clase campo-formulario.
+- Cambia el placeholder del campo nombre a «Ingresá tu nombre».
+- Destaca el párrafo de aceptación de condiciones agregando la clase condiciones-destacadas.
+- Crea una sección informativa con createElement(), asigna el mensaje con textContent, agrega la clase informacion-inscripcion y la inserta al final de main con appendChild().
+- Inserta reglas CSS dinámicas para transiciones, foco, sombras y resaltados.
+
+    PROM UTILIZADO
+    Trabaja sobre una copia del formulario de inscripción desarrollO punto5  (sin modificar el archivo original). En el JavaScript enlazado al documento, realiza lo siguiente:
+
+1. Selecciona el título principal del formulario y modifica su contenido.
+2. Selecciona los campos del formulario utilizando `querySelectorAll()`.
+3. Obtén y muestra en la consola la cantidad de campos encontrados.
+4. Recorre los campos seleccionados y agrégales una clase CSS.
+5. Crea una nueva sección informativa mediante `createElement()`.
+6. Asígnale contenido y una clase CSS, e insértala en el documento utilizando `appendChild()`.
+7. Selecciona uno de los campos y modifica su atributo `placeholder`.
+8. Selecciona el apartado de condiciones y destaca su presentación mediante una clase CSS.
+9. Enlaza y aplica desde JavaScript las hojas/reglas de estilo y las rutas de imágenes correspondientes para que el formulario quede visualmente completo y con vida (transiciones, sombras o detalles suaves).
+
+Aclaración: en este ejercicio no se debe procesar ni enviar el formulario mediante JavaScript; el trabajo se limita exclusivamente a la manipulación del DOM.
+
+Al finalizar, genera un archivo de texto (por ejemplo, `resumen_formulario.txt`) detallando exactamente qué cambios, enlaces y consultas se realizaron.
+

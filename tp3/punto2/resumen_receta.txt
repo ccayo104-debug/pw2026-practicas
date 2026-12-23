@@ -1,0 +1,37 @@
+Resumen de cambios realizados en el punto 2
+
+JavaScript utilizado: punto2/js/punto2.js
+
+1. Selección de la imagen principal
+Se seleccionó la imagen mediante document.querySelector("#info figure img").
+
+2. Consulta de atributos
+Se consultaron los atributos src y alt originales con getAttribute(). Sus valores se registraron en la consola del navegador.
+
+3. Modificación de la imagen
+Se utilizó setAttribute() para actualizar src a "imagenes/empanadas.webp" y para cambiar alt a "Empanadas salteñas caseras doradas y listas para servir".
+
+4. Apartado de recomendaciones
+Se encontró el título "Consejos" y se modificó el texto del párrafo siguiente con una recomendación sobre dejar enfriar el relleno antes de armar las empanadas.
+
+5. Clase CSS en los ingredientes
+Se agregó la clase "lista-ingredientes-dinamica" a la lista ul de la sección de ingredientes mediante classList.add().
+
+6. Estilos y mejoras visuales desde JavaScript
+Se agregó dinámicamente el enlace a la hoja css/estilos.css.
+Se aplicaron estilos a la imagen: bordes redondeados, sombra y transición suave.
+Se agregó una interacción al pasar el puntero sobre la imagen, con escala y cambio de sombra.
+Se agregaron reglas CSS para dar animación de entrada a las secciones, efectos hover a los ingredientes y movimiento suave a los pasos de preparación.
+
+    PROM UTILIZADO 
+    Trabaja en el punto2 (sin modificar el archivo original). Usando JavaScript enlazado al documento, implementa lo siguiente:
+
+1. Selecciona la imagen principal de la receta.
+2. Consulta los atributos `src` y `alt` de la imagen y muéstralos en la consola del navegador.
+3. Modifica la imagen utilizando `setAttribute()` para enlazar una nueva imagen y actualizar su texto alternativo.
+4. Selecciona el apartado de recomendaciones y modifica su contenido.
+5. Selecciona la lista de ingredientes y agrégale una clase CSS.
+6. Enlaza y aplica estilos desde JavaScript (tanto en la imagen como en la hoja/reglas de estilo) para que la página se vea más bonita y tenga más vida (por ejemplo, mejoras visuales, transiciones, sombras o detalles interactivos suaves).
+
+Al terminar, genera un archivo de texto (por ejemplo, `resumen_receta.txt`) explicando qué cambios y consultas se realizaron.
+

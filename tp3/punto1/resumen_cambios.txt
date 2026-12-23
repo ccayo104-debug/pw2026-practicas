@@ -1,0 +1,44 @@
+Resumen de cambios realizados en el punto 1
+
+Título y JavaScript
+1. Se modificó el título principal del currículum a "Currículum de Juan Pérez".
+2. Se consultó el título del documento mediante document.title y se mostró en la consola del navegador.
+3. Se consultó la dirección URL mediante document.URL y se mostró en la consola del navegador.
+4. Se agregó la clase CSS "nombre-destacado" al elemento h1 mediante classList.add().
+5. Se modificaron directamente con JavaScript los estilos del título principal: color, alineación, espaciado entre letras y sombra de texto.
+6. Se agregó mediante JavaScript una regla de estilo para la clase "nombre-destacado".
+
+Modificaciones visuales
+7. Se enlazó correctamente la hoja de estilos CSS ubicada en punto1/css/estilos.css.
+8. Se enlazó correctamente la fotografía desde punto1/imagenes/retrato-de-un-joven-empresario-confiado-que-trabaja-en-una-oficina-moderna.webp.
+9. Se mejoró el diseño con fondos, degradados, sombras, animaciones, efectos hover y adaptación responsive.
+
+Último cambio
+10. Se eliminó del pie de página el bloque visual que mostraba el título y la URL del documento. Esa información ahora queda registrada únicamente en la consola del navegador, por lo que la parte inferior de la página permanece limpia.
+
+Síntesis final
+Modifiqué el punto 1 agregando JavaScript para cambiar el título principal por "Currículum de Juan Pérez", consultar document.title y document.URL, agregar una clase CSS al nombre y aplicar estilos dinámicamente.
+
+También corregí los enlaces a la hoja de estilos y a la fotografía. Mejoré el diseño mediante degradados, sombras, animaciones, efectos hover y adaptación para dispositivos móviles.
+
+Finalmente, eliminé del pie de página el bloque visual que mostraba el título y la URL, dejando esta información disponible solamente en la consola del navegador.
+
+Archivos utilizados:
+- punto1/index.html
+- punto1/css/estilos.css
+- punto1/js/punto1.js
+    PROM UTILIZADO 
+    Trabaja sobre una copia del currículum del TP N.º 1 utilizando los archivos punto1/index.html, punto1/css/estilos.css y punto1/js/punto1.js. Realiza e integra los siguientes cambios:
+
+1. Modifica el título principal del currículum a "Currículum de Juan Pérez".
+2. Consulta el título del documento mediante document.title y muéstralo en la consola del navegador.
+3. Consulta la dirección URL mediante document.URL y muéstrala en la consola del navegador.
+4. Agrega la clase CSS "nombre-destacado" al elemento h1 mediante classList.add().
+5. Modifica directamente con JavaScript los estilos del título principal: color, alineación, espaciado entre letras y sombra de texto.
+6. Agrega mediante JavaScript una regla de estilo para la clase "nombre-destacado".
+7. Enlaza la hoja de estilos CSS en punto1/css/estilos.css.
+8. Enlaza la fotografía desde punto1/imagenes/retrato-de-un-joven-empresario-confiado-que-trabaja-en-una-oficina-moderna.webp.
+9. Mejora el diseño con fondos, degradados, sombras, animaciones, efectos hover y adaptación responsive.
+10. Elimina del pie de página el bloque visual que mostraba el título y la URL del documento, dejando esa información solo en la consola para mantener limpia la parte inferior.
+
+Al terminar, genera un archivo de texto (por ejemplo, resumen_punto1.txt) detallando exactamente qué cambios y consultas se aplicaron.
